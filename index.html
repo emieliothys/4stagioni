@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="4 Stagioni in Anzegem. Ontdek ons menu, lees onze reviews en neem contact met ons op.">
+    <meta name="theme-color" content="#ffffff">
+
+    <link rel="stylesheet" href="./css/style.css">
+
+    <title>4 Stagioni | Anzegem</title>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+        <div class="navbar-inner">
+
+        <a href="#" class="logo" aria-label="4 Stagioni - Home">
+            <!--
+            <span class="logo-text">4 Stagioni</span>
+            -->
+
+            <img
+                src="assets/logo-bw.png"
+                alt="4 Stagioni"
+                class="logo-image"
+            >
+        </a>
+
+            <nav class="nav-links" id="navLinks" aria-label="Hoofdnavigatie">
+                <a href="#menu">MENU</a>
+                <a href="#reviews">REVIEWS</a>
+                <a href="#contact">CONTACT</a>
+            </nav>
+
+            <div class="navbar-actions">
+                <button
+                    class="theme-toggle"
+                    id="themeToggle"
+                    type="button"
+                    aria-label="Donkere modus inschakelen"
+                >
+                    <span id="themeIcon" aria-hidden="true">🌙</span>
+                </button>
+
+                <button
+                    class="menu-toggle"
+                    id="menuToggle"
+                    type="button"
+                    aria-label="Menu openen"
+                    aria-expanded="false"
+                    aria-controls="navLinks"
+                >
+                    <span aria-hidden="true">☰</span>
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- MENU -->
+
+        <section id="menu" class="menu-section" aria-labelledby="menu-title">
+            <div class="menu-container">
+
+                <p class="menu-label">ONS MENU</p>
+                <h1 id="menu-title">Menu</h1>
+
+                <div class="menu-images">
+
+                    <a
+                        href="assets/menu1.jpg"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <img
+                            src="assets/menu1.jpg"
+                            alt="4 Stagioni menu - pagina 1"
+                            loading="lazy"
+                        >
+                    </a>
+
+                    <a
+                        href="assets/menu2.jpg"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <img
+                            src="assets/menu2.jpg"
+                            alt="4 Stagioni menu - pagina 2"
+                            loading="lazy"
+                        >
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- REVIEWS -->
+
+        <section id="reviews" class="reviews-section" aria-labelledby="reviews-title">
+            <div class="reviews-container">
+
+                <p class="reviews-label">WAT ONZE KLANTEN ZEGGEN</p>
+                <h2 id="reviews-title">Reviews</h2>
+
+                <div class="rating-overview">
+
+                    <div class="rating-score">
+                        <span class="rating-number" aria-label="4,6 op 5">
+                            4.6
+                        </span>
+
+                        <div class="stars" aria-label="5 sterren">
+                            ★ ★ ★ ★ ★
+                        </div>
+
+                        <p>
+                            Gebaseerd op
+                            <span id="google-review-count">66</span>
+                            Google-reviews
+                        </p>
+                    </div>
+
+                    <div class="rating-description">
+                        <p>
+                            Onze klanten waarderen het lekkere eten,
+                            de vriendelijke bediening en onze uitgebreide keuze.
+                        </p>
+
+                        <a
+                            href="https://www.google.com/search?cs=1&sxsrf=APpeQnt_OzXxS3lly2Icd5BxTuIczak5hg:1787719583929&q=4+Stagioni+Reviews&rflfq=1&num=20&stick=H4sIAAAAAAAAAONgkxIxNDG1MDUxMjM3M7IwMDE2MzYwNd_AyPiKUchEIbgkMT0zPy9TISi1LDO1vHgRKxZBAI-BmDVFAAAA&rldimm=14585426762804363057&tbm=lcl&hl=en-BE#lkt=LocalPoiReviews"
+                            class="google-reviews-button"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Bekijk alle Google-reviews
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <div class="review-cards">
+
+                    <article class="review-card">
+                        <div class="review-stars" aria-label="5 sterren">
+                            ★★★★★
+                        </div>
+
+                        <p>
+                            "Heel uitgebreid menu. Heel vriendelijke bediening.
+                            Zeker een aanrader, want het is ook lekker."
+                        </p>
+
+                        <span>Google-review</span>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-stars" aria-label="5 sterren">
+                            ★★★★★
+                        </div>
+
+                        <p>
+                            "Lekkere broodjes en goeie service,
+                            zeker een aanrader."
+                        </p>
+
+                        <span>Google-review</span>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="review-stars" aria-label="4 van 5 sterren">
+                            ★★★★☆
+                        </div>
+
+                        <p>
+                            "De broodjes zijn wel lekker."
+                        </p>
+
+                        <span>Google-review</span>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section id="contact" class="contact-section" aria-labelledby="contact-title">
+            <div class="contact-container">
+
+                <p class="contact-label">NEEM CONTACT OP</p>
+                <h2 id="contact-title">Contact</h2>
+
+                <p class="contact-intro">
+                    Heb je een vraag, wil je een grote bestelling plaatsen?
+                    Stuur ons rechtstreeks een bericht via Messenger.
+                </p>
+
+                <p class="contact-intro"> 
+                    Voor zelfde dag bestellingen, gelieve telefonisch contact op te nemen.
+                    Uiteraard kan je ook altijd langskomen in onze winkel.
+                </p>
+
+                <a
+                    href="https://m.me/4Stagioni.be"
+                    class="messenger-button"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Stuur 4 Stagioni een bericht via Messenger"
+                >
+                    <span class="messenger-icon" aria-hidden="true">💬</span>
+
+                    <span class="messenger-text">
+                        <strong>Stuur ons een bericht via Messenger</strong>
+                        <small>Chat met 4 Stagioni</small>
+                    </span>
+                </a>
+
+
+                <!-- CONTACTGEGEVENS -->
+
+                <div class="contact-details">
+
+                    <a
+                        href="https://www.google.com/maps/search/?api=1&query=Kerkstraat+41%2C+8570+Anzegem%2C+Belgium"
+                        class="contact-item"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Open 4 Stagioni in Google Maps"
+                    >
+                        <span class="contact-item-icon" aria-hidden="true">📍</span>
+
+                        <div>
+                            <strong>Bezoek ons</strong>
+
+                            <p>
+                                Kerkstraat 41<br>
+                                8570 Anzegem
+                            </p>
+                        </div>
+                    </a>
+
+
+                    <a
+                        href="tel:+3256702570"
+                        class="contact-item"
+                        aria-label="Bel 4 Stagioni"
+                    >
+                        <span class="contact-item-icon" aria-hidden="true">📞</span>
+
+                        <div>
+                            <strong>Bel ons</strong>
+
+                            <p>
+                                056 70 25 70
+                            </p>
+                        </div>
+                    </a>
+
+                </div>
+
+
+                <!-- OPENINGSUREN -->
+
+                <div class="opening-hours">
+
+                    <div class="opening-hours-header">
+                        <span class="opening-hours-icon" aria-hidden="true">🕐</span>
+                        <h3>Openingsuren</h3>
+                    </div>
+
+                    <div class="opening-hours-list">
+
+                        <div class="opening-hours-row">
+                            <span>Maandag</span>
+                            <span>07:00 – 13:30</span>
+                        </div>
+
+                        <div class="opening-hours-row">
+                            <span>Dinsdag</span>
+                            <span>07:00 – 13:30</span>
+                        </div>
+
+                        <div class="opening-hours-row">
+                            <span>Woensdag</span>
+                            <span>07:00 – 13:30</span>
+                        </div>
+
+                        <div class="opening-hours-row">
+                            <span>Donderdag</span>
+                            <span>07:00 – 13:30</span>
+                        </div>
+
+                        <div class="opening-hours-row">
+                            <span>Vrijdag</span>
+                            <span>07:00 – 18:00</span>
+                        </div>
+
+                        <div class="opening-hours-row">
+                            <span>Zaterdag</span>
+                            <span>08:00 – 14:00</span>
+                        </div>
+
+                        <div class="opening-hours-row closed">
+                            <span>Zondag</span>
+                            <span>Gesloten</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>&copy; 2026 - 4Stagioni</p>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+        /* MOBILE MENU */
+
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
+
+        menuToggle.addEventListener("click", () => {
+            const isOpen = navLinks.classList.toggle("open");
+
+            menuToggle.setAttribute("aria-expanded", isOpen);
+            menuToggle.setAttribute(
+                "aria-label",
+                isOpen ? "Menu sluiten" : "Menu openen"
+            );
+        });
+
+        document.querySelectorAll(".nav-links a").forEach(link => {
+            link.addEventListener("click", () => {
+                navLinks.classList.remove("open");
+
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.setAttribute("aria-label", "Menu openen");
+            });
+        });
+
+
+        /* THEME / DARK MODE */
+
+        const themeToggle = document.getElementById("themeToggle");
+        const themeIcon = document.getElementById("themeIcon");
+
+        const systemTheme = window.matchMedia(
+            "(prefers-color-scheme: dark)"
+        );
+
+        function getSystemTheme() {
+            return systemTheme.matches ? "dark" : "light";
+        }
+
+        function applyTheme(theme) {
+            document.documentElement.setAttribute("data-theme", theme);
+
+            if (theme === "dark") {
+                themeIcon.textContent = "☀️";
+
+                themeToggle.setAttribute(
+                    "aria-label",
+                    "Lichte modus inschakelen"
+                );
+            } else {
+                themeIcon.textContent = "🌙";
+
+                themeToggle.setAttribute(
+                    "aria-label",
+                    "Donkere modus inschakelen"
+                );
+            }
+        }
+
+        const savedTheme = localStorage.getItem("theme");
+
+        applyTheme(savedTheme || getSystemTheme());
+
+        themeToggle.addEventListener("click", () => {
+            const currentTheme =
+                document.documentElement.getAttribute("data-theme");
+
+            const newTheme =
+                currentTheme === "dark" ? "light" : "dark";
+
+            applyTheme(newTheme);
+            localStorage.setItem("theme", newTheme);
+        });
+
+        systemTheme.addEventListener("change", event => {
+            const savedTheme = localStorage.getItem("theme");
+
+            if (!savedTheme) {
+                applyTheme(event.matches ? "dark" : "light");
+            }
+        });
+    </script>
+
+</body>
+</html>

@@ -74,34 +74,71 @@
 
                 <div class="menu-images">
 
-                    <a
-                        href="assets/menu1.jpg"
-                        target="_blank"
-                        rel="noopener noreferrer"
+                    <button
+                        class="menu-image-button"
+                        type="button"
+                        data-image="assets/menu1.jpg"
+                        data-alt="4 Stagioni menu - pagina 1"
+                        aria-label="Bekijk menupagina 1 op volledig scherm"
                     >
                         <img
                             src="assets/menu1.jpg"
                             alt="4 Stagioni menu - pagina 1"
                             loading="lazy"
                         >
-                    </a>
+                    </button>
 
-                    <a
-                        href="assets/menu2.jpg"
-                        target="_blank"
-                        rel="noopener noreferrer"
+                    <button
+                        class="menu-image-button"
+                        type="button"
+                        data-image="assets/menu2.jpg"
+                        data-alt="4 Stagioni menu - pagina 2"
+                        aria-label="Bekijk menupagina 2 op volledig scherm"
                     >
                         <img
                             src="assets/menu2.jpg"
                             alt="4 Stagioni menu - pagina 2"
                             loading="lazy"
                         >
-                    </a>
+                    </button>
 
                 </div>
 
             </div>
         </section>
+
+        <dialog class="menu-viewer" id="menuViewer" aria-label="Menu bekijken">
+            <img class="menu-viewer-image" id="menuViewerImage" alt="">
+
+            <button
+                class="menu-viewer-control menu-viewer-close"
+                id="menuViewerClose"
+                type="button"
+                aria-label="Menu sluiten"
+            >
+                &times;
+            </button>
+
+            <button
+                class="menu-viewer-control menu-viewer-previous"
+                id="menuViewerPrevious"
+                type="button"
+                aria-label="Vorige menupagina"
+            >
+                &#8249;
+            </button>
+
+            <span class="menu-viewer-page" id="menuViewerPage" aria-live="polite"></span>
+
+            <button
+                class="menu-viewer-control menu-viewer-next"
+                id="menuViewerNext"
+                type="button"
+                aria-label="Volgende menupagina"
+            >
+                &#8250;
+            </button>
+        </dialog>
 
 
         <!-- REVIEWS -->
@@ -360,6 +397,62 @@
                 menuToggle.setAttribute("aria-expanded", "false");
                 menuToggle.setAttribute("aria-label", "Menu openen");
             });
+        });
+
+        /* FULL-SCREEN MENU VIEWER */
+
+        const menuViewer = document.getElementById("menuViewer");
+        const menuViewerImage = document.getElementById("menuViewerImage");
+        const menuViewerPage = document.getElementById("menuViewerPage");
+        const menuViewerItems = Array.from(
+            document.querySelectorAll(".menu-image-button")
+        );
+        let currentMenuPage = 0;
+
+        function showMenuPage(index) {
+            currentMenuPage =
+                (index + menuViewerItems.length) % menuViewerItems.length;
+            const menuItem = menuViewerItems[currentMenuPage];
+
+            menuViewerImage.src = menuItem.dataset.image;
+            menuViewerImage.alt = menuItem.dataset.alt;
+            menuViewerPage.textContent =
+                `Pagina ${currentMenuPage + 1} van ${menuViewerItems.length}`;
+        }
+
+        menuViewerItems.forEach((item, index) => {
+            item.addEventListener("click", () => {
+                showMenuPage(index);
+                menuViewer.showModal();
+            });
+        });
+
+        document.getElementById("menuViewerClose").addEventListener("click", () => {
+            menuViewer.close();
+        });
+
+        document.getElementById("menuViewerPrevious").addEventListener("click", () => {
+            showMenuPage(currentMenuPage - 1);
+        });
+
+        document.getElementById("menuViewerNext").addEventListener("click", () => {
+            showMenuPage(currentMenuPage + 1);
+        });
+
+        menuViewer.addEventListener("click", event => {
+            if (event.target === menuViewer) {
+                menuViewer.close();
+            }
+        });
+
+        menuViewer.addEventListener("keydown", event => {
+            if (event.key === "ArrowLeft") {
+                showMenuPage(currentMenuPage - 1);
+            } else if (event.key === "ArrowRight") {
+                showMenuPage(currentMenuPage + 1);
+            } else if (event.key === "Escape") {
+                menuViewer.close();
+            }
         });
 
 
